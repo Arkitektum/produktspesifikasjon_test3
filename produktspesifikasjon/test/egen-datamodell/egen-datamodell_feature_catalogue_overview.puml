@@ -1,0 +1,180 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Oversikt
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Arealplan" {
+  class Arealplan <<featureType>> {
+  }
+}
+
+package "Bestemmelsesområder" {
+  class "RpBestemmelseOmråde" as RpBestemmelseOmr_de <<featureType>> {
+  }
+  class RpBestemmelseRom <<featureType>> {
+  }
+  class RpBestemmelseMidlByggAnlegg <<featureType>> {
+  }
+  class RpBestemmelseRegTerreng <<featureType>> {
+  }
+}
+
+package "Fellesegenskaper" {
+  abstract class FellesegenskaperKart <<featureType>> {
+  }
+  abstract class FellesegenskaperArealplan <<featureType>> {
+  }
+}
+
+package "Formål" {
+  class "RpFormålGrense" as RpForm_lGrense <<featureType>> {
+  }
+  class "RpHandlingOmråde" as RpHandlingOmr_de <<featureType>> {
+  }
+  class "RpArealformålOmråde" as RpArealform_lOmr_de <<featureType>> {
+  }
+  class RpHandlingRom <<featureType>> {
+  }
+}
+
+package "Hensyn" {
+  class "RpBåndleggingSone" as RpB_ndleggingSone <<featureType>> {
+  }
+  abstract class RpHensynSone <<featureType>> {
+  }
+  class RpInfrastrukturSone <<featureType>> {
+  }
+  class RpAngittHensynSone <<featureType>> {
+  }
+  class "RpStøySone" as RpSt_ySone <<featureType>> {
+  }
+  class RpFareSone <<featureType>> {
+  }
+  class "RpGjennomføringSone" as RpGjennomf_ringSone <<featureType>> {
+  }
+  class RpDetaljeringSone <<featureType>> {
+  }
+  class RpSikringSone <<featureType>> {
+  }
+  class RpHensynRom <<featureType>> {
+  }
+}
+
+package "Juridiske linjer og punkt" {
+  class "RpRegulertHøyde" as RpRegulertH_yde <<featureType>> {
+  }
+  class RpJuridiskPunkt <<featureType>> {
+  }
+  class RpJuridiskLinje <<featureType>> {
+  }
+}
+
+package "Planområde" {
+  class RpGrense <<featureType>> {
+  }
+  class "RpOmråde" as RpOmr_de <<featureType>> {
+  }
+  abstract class RpObjekt <<featureType>> {
+  }
+}
+
+package "Påskrift" {
+  class "RpPåskrift" as RpP_skrift <<featureType>> {
+  }
+}
+
+
+FellesegenskaperArealplan <|-- Arealplan
+Arealplan --> RpOmr_de : rpOmråde [1..*]
+RpObjekt <|-- RpGrense
+RpObjekt <|-- RpOmr_de
+RpOmr_de --> RpGrense : avgrensesAv [0..*]
+RpOmr_de --> RpRegulertH_yde : regulertHøyde [0..*]
+RpOmr_de --> RpBestemmelseMidlByggAnlegg : midlByggAnlegg [0..*]
+RpOmr_de --> RpDetaljeringSone : detaljering [0..*]
+RpOmr_de --> RpJuridiskPunkt : juridiskPunkt [0..*]
+RpOmr_de --> RpArealform_lOmr_de : formål [1..*]
+RpOmr_de --> RpInfrastrukturSone : infrastruktur [0..*]
+RpOmr_de --> RpGjennomf_ringSone : gjennomføring [0..*]
+RpOmr_de --> RpFareSone : fare [0..*]
+RpOmr_de --> RpBestemmelseOmr_de : bestemmelseOmråde [0..*]
+RpOmr_de --> RpB_ndleggingSone : båndlegging [0..*]
+RpOmr_de --> RpSikringSone : sikring [0..*]
+RpOmr_de --> RpSt_ySone : støy [0..*]
+RpOmr_de --> RpHensynSone : [0]
+RpOmr_de --> RpAngittHensynSone : angittHensyn [0..*]
+RpOmr_de --> RpJuridiskLinje : juridiskLinje [0..*]
+FellesegenskaperKart <|-- RpObjekt
+RpObjekt <|-- RpForm_lGrense
+RpObjekt <|-- RpHandlingOmr_de
+RpHandlingOmr_de --> RpHandlingRom : rom [0..1]
+RpObjekt <|-- RpArealform_lOmr_de
+RpArealform_lOmr_de --> RpForm_lGrense : avgrensesAv [0..*]
+RpArealform_lOmr_de --> RpHandlingOmr_de : handlingsområde [0..*]
+RpObjekt <|-- RpHandlingRom
+RpHensynSone <|-- RpB_ndleggingSone
+RpObjekt <|-- RpHensynSone
+RpHensynSone --> RpHensynRom : rom [0..1]
+RpHensynSone <|-- RpInfrastrukturSone
+RpHensynSone <|-- RpAngittHensynSone
+RpHensynSone <|-- RpSt_ySone
+RpHensynSone <|-- RpFareSone
+RpHensynSone <|-- RpGjennomf_ringSone
+RpHensynSone <|-- RpDetaljeringSone
+RpHensynSone <|-- RpSikringSone
+RpObjekt <|-- RpHensynRom
+RpObjekt <|-- RpBestemmelseOmr_de
+RpBestemmelseOmr_de --> RpBestemmelseRom : rom [0..1]
+RpBestemmelseOmr_de --> RpBestemmelseRegTerreng : regulertTerreng [0..*]
+RpObjekt <|-- RpBestemmelseRom
+RpObjekt <|-- RpBestemmelseMidlByggAnlegg
+RpBestemmelseMidlByggAnlegg --> RpBestemmelseRom : rom [0..1]
+RpBestemmelseMidlByggAnlegg --> RpBestemmelseRegTerreng : regulertTerreng [0..*]
+RpObjekt <|-- RpBestemmelseRegTerreng
+RpObjekt <|-- RpRegulertH_yde
+RpObjekt <|-- RpJuridiskPunkt
+RpObjekt <|-- RpJuridiskLinje
+RpObjekt <|-- RpP_skrift
+RpP_skrift --> RpOmr_de : [0..1]
+RpP_skrift --> RpArealform_lOmr_de : formål [0..1]
+RpP_skrift --> RpB_ndleggingSone : båndlegging [0..1]
+RpP_skrift --> RpHensynSone : [0]
+RpP_skrift --> RpInfrastrukturSone : infrastruktur [0..1]
+RpP_skrift --> RpAngittHensynSone : angittHensyn [0..1]
+RpP_skrift --> RpSt_ySone : støy [0..1]
+RpP_skrift --> RpFareSone : fare [0..1]
+RpP_skrift --> RpGjennomf_ringSone : gjennomføring [0..1]
+RpP_skrift --> RpDetaljeringSone : detaljering [0..1]
+RpP_skrift --> RpSikringSone : sikring [0..1]
+RpP_skrift --> RpBestemmelseOmr_de : bestemmelseOmråde [0..1]
+RpP_skrift --> RpBestemmelseMidlByggAnlegg : midlByggAnlegg [0..1]
+RpP_skrift --> RpRegulertH_yde : regulertHøyde [0..1]
+RpP_skrift --> RpJuridiskPunkt : juridiskPunkt [0..1]
+RpP_skrift --> RpJuridiskLinje : juridiskLinje [0..1]
+
+@enduml

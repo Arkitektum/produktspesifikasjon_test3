@@ -1,0 +1,72 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Arealplan
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Arealplan" {
+
+  class Arealplan <<featureType>> {
+    + nasjonalArealplanId [1] : NasjonalArealplanId
+    + plantype [1] : RpPlantype
+    + plannavn [1] : CharacterString
+    + planstatus [1] : Planstatus
+    + omPlanbestemmelser [1] : OmPlanbestemmelser
+    + lovreferanse [1] : Lovreferanse
+    + lovreferanseBeskrivelse [0..1] : CharacterString
+    + versjonsdato [0..1] : Date
+    + versjonsnummer [0..1] : CharacterString
+    + alternativReferanse [0..1] : CharacterString
+    + forslagsstillerType [0..1] : ForslagsstillerType
+    + planhøring [0..1] : Planhøring
+  }
+
+  class NasjonalArealplanId <<dataType>> {
+    + kommunenummer [0..1] : Kommunenummer
+    + landkode [0..1] : Landkode
+    + planid [1] : CharacterString
+  }
+
+  class "Planhøring" as Planh_ring <<dataType>> {
+    + høringsversjon [1] : Integer
+    + høringsalternativ [0..1] : CharacterString
+    + høringsstart [0..1] : Date
+    + høringsslutt [0..1] : Date
+  }
+}
+
+package "Eksterne referanser" <<Frame>> {
+  class FellesegenskaperArealplan <<Fellesegenskaper>> {
+  }
+  class "RpOmråde" as RpOmr_de <<Planområde>> {
+  }
+}
+
+FellesegenskaperArealplan <|-- Arealplan
+Arealplan --> RpOmr_de : rpOmråde [1..*]
+
+@enduml

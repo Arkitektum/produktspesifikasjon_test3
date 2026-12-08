@@ -1,0 +1,114 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Planområde
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Planområde" {
+
+  class RpGrense <<featureType>> {
+    + grense [1] : GM_Curve
+  }
+
+  class "RpOmråde" as RpOmr_de <<featureType>> {
+    + område [1] : GM_MultiSurface
+  }
+
+  abstract class RpObjekt <<featureType>> {
+    + nasjonalArealplanId [0..1] : NasjonalArealplanId
+    + vertikalnivå [0..1] : Vertikalnivå
+    + vertikallag [0..1] : Vertikallag
+  }
+
+  class NasjonalArealplanId <<dataType>> {
+    + kommunenummer [0..1] : Kommunenummer
+    + landkode [0..1] : Landkode
+    + planid [1] : CharacterString
+  }
+
+  class Vertikallag <<dataType>> {
+    + lag [1] : CharacterString
+    + referansehøyde [0..1] : Real
+  }
+}
+
+package "Eksterne referanser" <<Frame>> {
+  class FellesegenskaperKart <<Fellesegenskaper>> {
+  }
+  class RpAngittHensynSone <<Hensyn>> {
+  }
+  class "RpArealformålOmråde" as RpArealform_lOmr_de <<Formål>> {
+  }
+  class RpBestemmelseMidlByggAnlegg <<Bestemmelsesområder>> {
+  }
+  class "RpBestemmelseOmråde" as RpBestemmelseOmr_de <<Bestemmelsesområder>> {
+  }
+  class "RpBåndleggingSone" as RpB_ndleggingSone <<Hensyn>> {
+  }
+  class RpDetaljeringSone <<Hensyn>> {
+  }
+  class RpFareSone <<Hensyn>> {
+  }
+  class "RpGjennomføringSone" as RpGjennomf_ringSone <<Hensyn>> {
+  }
+  class RpHensynSone <<Hensyn>> {
+  }
+  class RpInfrastrukturSone <<Hensyn>> {
+  }
+  class RpJuridiskLinje <<Juridiske linjer og punkt>> {
+  }
+  class RpJuridiskPunkt <<Juridiske linjer og punkt>> {
+  }
+  class "RpRegulertHøyde" as RpRegulertH_yde <<Juridiske linjer og punkt>> {
+  }
+  class RpSikringSone <<Hensyn>> {
+  }
+  class "RpStøySone" as RpSt_ySone <<Hensyn>> {
+  }
+}
+
+RpObjekt <|-- RpGrense
+RpObjekt <|-- RpOmr_de
+RpOmr_de --> RpGrense : avgrensesAv [0..*]
+RpOmr_de --> RpRegulertH_yde : regulertHøyde [0..*]
+RpOmr_de --> RpBestemmelseMidlByggAnlegg : midlByggAnlegg [0..*]
+RpOmr_de --> RpDetaljeringSone : detaljering [0..*]
+RpOmr_de --> RpJuridiskPunkt : juridiskPunkt [0..*]
+RpOmr_de --> RpArealform_lOmr_de : formål [1..*]
+RpOmr_de --> RpInfrastrukturSone : infrastruktur [0..*]
+RpOmr_de --> RpGjennomf_ringSone : gjennomføring [0..*]
+RpOmr_de --> RpFareSone : fare [0..*]
+RpOmr_de --> RpBestemmelseOmr_de : bestemmelseOmråde [0..*]
+RpOmr_de --> RpB_ndleggingSone : båndlegging [0..*]
+RpOmr_de --> RpSikringSone : sikring [0..*]
+RpOmr_de --> RpSt_ySone : støy [0..*]
+RpOmr_de --> RpHensynSone : [0]
+RpOmr_de --> RpAngittHensynSone : angittHensyn [0..*]
+RpOmr_de --> RpJuridiskLinje : juridiskLinje [0..*]
+FellesegenskaperKart <|-- RpObjekt
+
+@enduml
