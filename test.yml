@@ -5,6 +5,8 @@ product_slug: test
 updated: '2026-12-07'
 scopes:
 - name: Egen datamodell
-  url: inputs/test/egen-datamodell.feature_types.json
-  generator: custom
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Kommunal-%20og%20moderniseringsdepartementet/Arealplan/Reguleringsplanforslag/Regplanforslag-2023_kodeendring2025.xml
+  generator: xmi
   description: Datamodell (Egen datamodell)
+  package: EAPK_06C7CB96_09E9_4cc0_8DEB_846F380AA83C
+  package_name: Regplanforslag 20230701_forskriftsendring20250701
