@@ -1,0 +1,103 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Påskrift
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Påskrift" {
+
+  class "RpPåskrift" as RpP_skrift <<featureType>> {
+    + posisjon [1] : GM_Point
+    + tekststreng [1] : CharacterString
+    + påskriftType [1] : PåskriftType
+    + tekstplassering [0..1] : GM_Primitive
+    + formatering [0..1] : Tekstformatering
+  }
+
+  class Tekstformatering <<dataType>> {
+    + skrifttype [0..1] : CharacterString
+    + fontStørrelse [0..1] : Integer
+    + referansemålestokk [0..1] : Integer
+  }
+}
+
+package "Eksterne referanser" <<Frame>> {
+  class RpAngittHensynSone <<Hensyn>> {
+  }
+  class "RpArealformålOmråde" as RpArealform_lOmr_de <<Formål>> {
+  }
+  class RpBestemmelseMidlByggAnlegg <<Bestemmelsesområder>> {
+  }
+  class "RpBestemmelseOmråde" as RpBestemmelseOmr_de <<Bestemmelsesområder>> {
+  }
+  class "RpBåndleggingSone" as RpB_ndleggingSone <<Hensyn>> {
+  }
+  class RpDetaljeringSone <<Hensyn>> {
+  }
+  class RpFareSone <<Hensyn>> {
+  }
+  class "RpGjennomføringSone" as RpGjennomf_ringSone <<Hensyn>> {
+  }
+  class RpHensynSone <<Hensyn>> {
+  }
+  class RpInfrastrukturSone <<Hensyn>> {
+  }
+  class RpJuridiskLinje <<Juridiske linjer og punkt>> {
+  }
+  class RpJuridiskPunkt <<Juridiske linjer og punkt>> {
+  }
+  class RpObjekt <<Planområde>> {
+  }
+  class "RpOmråde" as RpOmr_de <<Planområde>> {
+  }
+  class "RpRegulertHøyde" as RpRegulertH_yde <<Juridiske linjer og punkt>> {
+  }
+  class RpSikringSone <<Hensyn>> {
+  }
+  class "RpStøySone" as RpSt_ySone <<Hensyn>> {
+  }
+}
+
+RpObjekt <|-- RpP_skrift
+RpP_skrift --> RpOmr_de : [0..1]
+RpP_skrift --> RpArealform_lOmr_de : formål [0..1]
+RpP_skrift --> RpB_ndleggingSone : båndlegging [0..1]
+RpP_skrift --> RpHensynSone : [0]
+RpP_skrift --> RpInfrastrukturSone : infrastruktur [0..1]
+RpP_skrift --> RpAngittHensynSone : angittHensyn [0..1]
+RpP_skrift --> RpSt_ySone : støy [0..1]
+RpP_skrift --> RpFareSone : fare [0..1]
+RpP_skrift --> RpGjennomf_ringSone : gjennomføring [0..1]
+RpP_skrift --> RpDetaljeringSone : detaljering [0..1]
+RpP_skrift --> RpSikringSone : sikring [0..1]
+RpP_skrift --> RpBestemmelseOmr_de : bestemmelseOmråde [0..1]
+RpP_skrift --> RpBestemmelseMidlByggAnlegg : midlByggAnlegg [0..1]
+RpP_skrift --> RpRegulertH_yde : regulertHøyde [0..1]
+RpP_skrift --> RpJuridiskPunkt : juridiskPunkt [0..1]
+RpP_skrift --> RpJuridiskLinje : juridiskLinje [0..1]
+
+@enduml

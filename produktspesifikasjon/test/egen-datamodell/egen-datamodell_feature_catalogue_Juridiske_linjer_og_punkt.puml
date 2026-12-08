@@ -1,0 +1,68 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Juridiske linjer og punkt
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Juridiske linjer og punkt" {
+
+  class "RpRegulertHøyde" as RpRegulertH_yde <<featureType>> {
+    + linjeforløp [1] : GM_Curve
+    + høydeFraPlanbestemmelse [1] : HøydeFraPlanbestemmelse
+  }
+
+  class RpJuridiskPunkt <<featureType>> {
+    + posisjon [1] : GM_Point
+    + juridiskPunkttype [1] : RpJuridiskPunktType
+    + objektnavn [0..1] : CharacterString
+    + retningsvektor [0..1] : Vector
+  }
+
+  class RpJuridiskLinje <<featureType>> {
+    + linjeforløp [1] : GM_Curve
+    + juridiskLinjetype [1] : RpJuridiskLinjeType
+    + objektnavn [0..1] : CharacterString
+  }
+
+  class "HøydeFraPlanbestemmelse" as H_ydeFraPlanbestemmelse <<dataType>> {
+    + regulertHøyde [1] : Real
+    + typeHøyde [1] : TypeHøyde
+    + høydereferansesystem [0..1] : Høydereferansesystem
+    + terrengreferanse [0..1] : Terrengreferanse
+  }
+}
+
+package "Eksterne referanser" <<Frame>> {
+  class RpObjekt <<Planområde>> {
+  }
+}
+
+RpObjekt <|-- RpRegulertH_yde
+RpObjekt <|-- RpJuridiskPunkt
+RpObjekt <|-- RpJuridiskLinje
+
+@enduml

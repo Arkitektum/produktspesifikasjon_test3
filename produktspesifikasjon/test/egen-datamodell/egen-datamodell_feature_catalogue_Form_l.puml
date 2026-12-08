@@ -1,0 +1,77 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Formål
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Formål" {
+
+  class "RpFormålGrense" as RpForm_lGrense <<featureType>> {
+    + grense [1] : GM_Curve
+  }
+
+  class "RpHandlingOmråde" as RpHandlingOmr_de <<featureType>> {
+    + område [1] : GM_Surface
+  }
+
+  class "RpArealformålOmråde" as RpArealform_lOmr_de <<featureType>> {
+    + område [1] : GM_MultiSurface
+    + arealformål [1] : RpArealformål
+    + feltnavn [1] : CharacterString
+    + beskrivelse [0..1] : CharacterString
+    + eierform [1] : EierformType
+    + utnytting [0..*] : Utnytting
+    + uteoppholdsareal [0..1] : Integer
+    + avkjørselsbestemmelse [0..1] : Avkjørselsbestemmelse
+    + byggverkbestemmelse [0..1] : Byggverkbestemmelse
+  }
+
+  class RpHandlingRom <<featureType>> {
+    + rom [1] : GM_Solid
+  }
+
+  class Utnytting <<dataType>> {
+    + utnyttingstype [1] : Utnyttingstype
+    + utnyttingstall [0..1] : Integer
+    + utnyttingstall_minimum [0..1] : Integer
+  }
+}
+
+package "Eksterne referanser" <<Frame>> {
+  class RpObjekt <<Planområde>> {
+  }
+}
+
+RpObjekt <|-- RpForm_lGrense
+RpObjekt <|-- RpHandlingOmr_de
+RpHandlingOmr_de --> RpHandlingRom : rom [0..1]
+RpObjekt <|-- RpArealform_lOmr_de
+RpArealform_lOmr_de --> RpForm_lGrense : avgrensesAv [0..*]
+RpArealform_lOmr_de --> RpHandlingOmr_de : handlingsområde [0..*]
+RpObjekt <|-- RpHandlingRom
+
+@enduml

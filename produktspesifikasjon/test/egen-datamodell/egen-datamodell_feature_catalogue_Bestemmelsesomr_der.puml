@@ -1,0 +1,76 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Test - Egen datamodell - Bestemmelsesområder
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Bestemmelsesområder" {
+
+  class "RpBestemmelseOmråde" as RpBestemmelseOmr_de <<featureType>> {
+    + område [1] : GM_MultiSurface
+    + bestemmelseHjemmel [1..*] : RpBestemmelseHjemmel
+    + bestemmelseOmrådeNavn [1] : CharacterString
+  }
+
+  class RpBestemmelseRom <<featureType>> {
+    + rom [1] : GM_Solid
+  }
+
+  class RpBestemmelseMidlByggAnlegg <<featureType>> {
+    + område [1] : GM_MultiSurface
+    + bestemmelseOmrådeNavn [1] : CharacterString
+    + gyldigTilDato [1] : Date
+    + avgjørelsesdato [0..1] : Date
+    + saksnummer [0..1] : Saksnummer
+  }
+
+  class RpBestemmelseRegTerreng <<featureType>> {
+    + overflate [1] : GM_Surface
+    + overflateType [1] : RegulertOverflateType
+  }
+
+  class Saksnummer <<dataType>> {
+    + saksår [1] : Integer
+    + sakssekvensnummer [1] : Integer
+  }
+}
+
+package "Eksterne referanser" <<Frame>> {
+  class RpObjekt <<Planområde>> {
+  }
+}
+
+RpObjekt <|-- RpBestemmelseOmr_de
+RpBestemmelseOmr_de --> RpBestemmelseRom : rom [0..1]
+RpBestemmelseOmr_de --> RpBestemmelseRegTerreng : regulertTerreng [0..*]
+RpObjekt <|-- RpBestemmelseRom
+RpObjekt <|-- RpBestemmelseMidlByggAnlegg
+RpBestemmelseMidlByggAnlegg --> RpBestemmelseRom : rom [0..1]
+RpBestemmelseMidlByggAnlegg --> RpBestemmelseRegTerreng : regulertTerreng [0..*]
+RpObjekt <|-- RpBestemmelseRegTerreng
+
+@enduml
