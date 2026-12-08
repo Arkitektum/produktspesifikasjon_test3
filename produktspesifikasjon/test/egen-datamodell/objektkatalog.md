@@ -2,45 +2,221 @@
 
 **Kilde:** [SOSI UML XMI-fil](https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Kommunal-%20og%20moderniseringsdepartementet/Arealplan/Reguleringsplanforslag/Regplanforslag-2023_kodeendring2025.xml)
 
-#### Oversikt
+#### Pakkerealisering Regplanforslag
 
-<a href="egen-datamodell_feature_catalogue_overview.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_overview.png" alt="Datamodell Egen datamodell - oversikt" style="max-width: 100%; height: auto;" /></a>
+Diagram som viser at denne modellen er realisert fra SOSI Generelle typer og fagområdestandarden Plan 5.0
 
-#### Pakke: Arealplan
+<a href="egen-datamodell_diagram_Pakkerealisering_Regplanforslag.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Pakkerealisering_Regplanforslag.svg" alt="Datamodell Egen datamodell - Pakkerealisering Regplanforslag" style="max-width: 100%; height: auto;" /></a>
 
-<a href="egen-datamodell_feature_catalogue_Arealplan.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Arealplan.png" alt="Datamodell Egen datamodell - Arealplan" style="max-width: 100%; height: auto;" /></a>
+#### Oversiktsdiagram
 
-#### Pakke: Bestemmelsesområder
+Diagram som viser sammenhengen mellom objekttypene i modellen
 
-<a href="egen-datamodell_feature_catalogue_Bestemmelsesomr_der.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Bestemmelsesomr_der.png" alt="Datamodell Egen datamodell - Bestemmelsesområder" style="max-width: 100%; height: auto;" /></a>
+<a href="egen-datamodell_diagram_Oversiktsdiagram.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Oversiktsdiagram.svg" alt="Datamodell Egen datamodell - Oversiktsdiagram" style="max-width: 100%; height: auto;" /></a>
 
-#### Pakke: Fellesegenskaper
+#### Realisering Fellesegenskaper
 
-<a href="egen-datamodell_feature_catalogue_Fellesegenskaper.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Fellesegenskaper.png" alt="Datamodell Egen datamodell - Fellesegenskaper" style="max-width: 100%; height: auto;" /></a>
+Diagram som viser hvordan Fellesegenskaper er realisert fra SOSI Generelle Typer 5.1
 
-#### Pakke: Formål
+<a href="egen-datamodell_diagram_Realisering_Fellesegenskaper.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Fellesegenskaper.svg" alt="Datamodell Egen datamodell - Realisering Fellesegenskaper" style="max-width: 100%; height: auto;" /></a>
 
-<a href="egen-datamodell_feature_catalogue_Form_l.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Form_l.png" alt="Datamodell Egen datamodell - Formål" style="max-width: 100%; height: auto;" /></a>
+#### Hoveddiagram Fellesegenskaper
 
-#### Pakke: Hensyn
+Diagram som viser Fellesegenskaper
 
-<a href="egen-datamodell_feature_catalogue_Hensyn.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Hensyn.png" alt="Datamodell Egen datamodell - Hensyn" style="max-width: 100%; height: auto;" /></a>
+<a href="egen-datamodell_diagram_Hoveddiagram_Fellesegenskaper.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_Fellesegenskaper.svg" alt="Datamodell Egen datamodell - Hoveddiagram Fellesegenskaper" style="max-width: 100%; height: auto;" /></a>
 
-#### Pakke: Juridiske linjer og punkt
+#### Hoveddiagram Arealplan
 
-<a href="egen-datamodell_feature_catalogue_Juridiske_linjer_og_punkt.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Juridiske_linjer_og_punkt.png" alt="Datamodell Egen datamodell - Juridiske linjer og punkt" style="max-width: 100%; height: auto;" /></a>
+Diagram som viser klassene i denne pakka, Arealplan
 
-#### Pakke: Planområde
+<a href="egen-datamodell_diagram_Hoveddiagram_Arealplan.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_Arealplan.svg" alt="Datamodell Egen datamodell - Hoveddiagram Arealplan" style="max-width: 100%; height: auto;" /></a>
 
-<a href="egen-datamodell_feature_catalogue_Planomr_de.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_Planomr_de.png" alt="Datamodell Egen datamodell - Planområde" style="max-width: 100%; height: auto;" /></a>
+#### Hoveddiagram RpOmåde
 
-#### Pakke: Påskrift
+Diagram som viser klassene i denne pakka, Planområde
 
-<a href="egen-datamodell_feature_catalogue_P_skrift.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue_P_skrift.png" alt="Datamodell Egen datamodell - Påskrift" style="max-width: 100%; height: auto;" /></a>
+<a href="egen-datamodell_diagram_Hoveddiagram_RpOm_de.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_RpOm_de.svg" alt="Datamodell Egen datamodell - Hoveddiagram RpOmåde" style="max-width: 100%; height: auto;" /></a>
 
-#### Komplett diagram
+#### Oversiktsdiagram RpOmåde
 
-<a href="egen-datamodell_feature_catalogue.png" title="Klikk for stor visning"><img src="egen-datamodell_feature_catalogue.png" alt="Datamodell Egen datamodell" style="max-width: 100%; height: auto;" /></a>
+Diagram som viser klassene i denne pakka, Planområde
+
+<a href="egen-datamodell_diagram_Oversiktsdiagram_RpOm_de.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Oversiktsdiagram_RpOm_de.svg" alt="Datamodell Egen datamodell - Oversiktsdiagram RpOmåde" style="max-width: 100%; height: auto;" /></a>
+
+#### Hoveddiagram Formål
+
+Diagram som viser klassene i denne pakka, Formål
+
+<a href="egen-datamodell_diagram_Hoveddiagram_Form_l.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_Form_l.svg" alt="Datamodell Egen datamodell - Hoveddiagram Formål" style="max-width: 100%; height: auto;" /></a>
+
+#### Hoveddiagram HensynSoner
+
+Diagram som viser klassene i denne pakka, Hensyn
+
+<a href="egen-datamodell_diagram_Hoveddiagram_HensynSoner.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_HensynSoner.svg" alt="Datamodell Egen datamodell - Hoveddiagram HensynSoner" style="max-width: 100%; height: auto;" /></a>
+
+#### Oversiktdiagram HensynSoner
+
+Diagram som viser objekttypene for hensynssoner og sammenhengen med planområdet
+
+<a href="egen-datamodell_diagram_Oversiktdiagram_HensynSoner.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Oversiktdiagram_HensynSoner.svg" alt="Datamodell Egen datamodell - Oversiktdiagram HensynSoner" style="max-width: 100%; height: auto;" /></a>
+
+#### Hoveddiagram Bestemmelsesområder
+
+Diagram som viser klassene i denne pakka, Bestemmelsesområder
+
+<a href="egen-datamodell_diagram_Hoveddiagram_Bestemmelsesomr_der.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_Bestemmelsesomr_der.svg" alt="Datamodell Egen datamodell - Hoveddiagram Bestemmelsesområder" style="max-width: 100%; height: auto;" /></a>
+
+#### Oversiktsdiagram Bestemmelsesområder
+
+Diagram som viser objekttypene for bestemmelsesområde og sammenhengen med planområdet
+
+<a href="egen-datamodell_diagram_Oversiktsdiagram_Bestemmelsesomr_der.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Oversiktsdiagram_Bestemmelsesomr_der.svg" alt="Datamodell Egen datamodell - Oversiktsdiagram Bestemmelsesområder" style="max-width: 100%; height: auto;" /></a>
+
+#### Hoveddiagram Linjer og Punkt
+
+Diagram som viser klassene i denne pakka, Juridiske linjer og punkt
+
+<a href="egen-datamodell_diagram_Hoveddiagram_Linjer_og_Punkt.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_Linjer_og_Punkt.svg" alt="Datamodell Egen datamodell - Hoveddiagram Linjer og Punkt" style="max-width: 100%; height: auto;" /></a>
+
+#### Oversiktsdiagram Linjer og Punkt
+
+Diagram som viser objekttypene for juridiske linjer og punkt, og sammenhengen med planområdet
+
+<a href="egen-datamodell_diagram_Oversiktsdiagram_Linjer_og_Punkt.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Oversiktsdiagram_Linjer_og_Punkt.svg" alt="Datamodell Egen datamodell - Oversiktsdiagram Linjer og Punkt" style="max-width: 100%; height: auto;" /></a>
+
+#### Hoveddiagram Påskrift
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Hoveddiagram_P_skrift.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Hoveddiagram_P_skrift.svg" alt="Datamodell Egen datamodell - Hoveddiagram Påskrift" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Arealplan og Planområde
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Arealplan_og_Planomr_de.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Arealplan_og_Planomr_de.svg" alt="Datamodell Egen datamodell - Endring Arealplan og Planområde" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Regulert høyde
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Regulert_h_yde.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Regulert_h_yde.svg" alt="Datamodell Egen datamodell - Endring Regulert høyde" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Påskrift
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_P_skrift.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_P_skrift.svg" alt="Datamodell Egen datamodell - Endring Påskrift" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Linjer og Punkt
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Linjer_og_Punkt.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Linjer_og_Punkt.svg" alt="Datamodell Egen datamodell - Endring Linjer og Punkt" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Hensynsone
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Hensynsone.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Hensynsone.svg" alt="Datamodell Egen datamodell - Endring Hensynsone" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Hensynsone kodelister
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Hensynsone_kodelister.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Hensynsone_kodelister.svg" alt="Datamodell Egen datamodell - Endring Hensynsone kodelister" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Formål
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Form_l.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Form_l.svg" alt="Datamodell Egen datamodell - Endring Formål" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring BestemmelseOmråde
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_BestemmelseOmr_de.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_BestemmelseOmr_de.svg" alt="Datamodell Egen datamodell - Endring BestemmelseOmråde" style="max-width: 100%; height: auto;" /></a>
+
+#### Endring Fellesegenskaper
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Endring_Fellesegenskaper.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Endring_Fellesegenskaper.svg" alt="Datamodell Egen datamodell - Endring Fellesegenskaper" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Arealplan
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Arealplan.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Arealplan.svg" alt="Datamodell Egen datamodell - Realisering Arealplan" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering RpOmråde
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_RpOmr_de.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_RpOmr_de.svg" alt="Datamodell Egen datamodell - Realisering RpOmråde" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Formål Datatyper
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Form_l_Datatyper.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Form_l_Datatyper.svg" alt="Datamodell Egen datamodell - Realisering Formål Datatyper" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Formål
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Form_l.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Form_l.svg" alt="Datamodell Egen datamodell - Realisering Formål" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Hensynsone
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Hensynsone.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Hensynsone.svg" alt="Datamodell Egen datamodell - Realisering Hensynsone" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Hensynsone kodelister
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Hensynsone_kodelister.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Hensynsone_kodelister.svg" alt="Datamodell Egen datamodell - Realisering Hensynsone kodelister" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering BestemmelseOmråde
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_BestemmelseOmr_de.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_BestemmelseOmr_de.svg" alt="Datamodell Egen datamodell - Realisering BestemmelseOmråde" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Linjer og Punkt
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Linjer_og_Punkt.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Linjer_og_Punkt.svg" alt="Datamodell Egen datamodell - Realisering Linjer og Punkt" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Regulert høyde
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_Regulert_h_yde.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Regulert_h_yde.svg" alt="Datamodell Egen datamodell - Realisering Regulert høyde" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Påskrift
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_P_skrift.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_P_skrift.svg" alt="Datamodell Egen datamodell - Realisering Påskrift" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering NasjonalArealplanId
+
+Diagram som viser hvordan denne spesifikasjonen realiserer klasser fra fagområdestandarden
+
+<a href="egen-datamodell_diagram_Realisering_NasjonalArealplanId.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_NasjonalArealplanId.svg" alt="Datamodell Egen datamodell - Realisering NasjonalArealplanId" style="max-width: 100%; height: auto;" /></a>
+
+#### Realisering Arealplan Kodelister
+
+Diagram som illustrerer endringer siden forrige versjon av spesifikasjonen
+
+<a href="egen-datamodell_diagram_Realisering_Arealplan_Kodelister.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Realisering_Arealplan_Kodelister.svg" alt="Datamodell Egen datamodell - Realisering Arealplan Kodelister" style="max-width: 100%; height: auto;" /></a>
 
 #### FellesegenskaperKart (abstrakt)
 

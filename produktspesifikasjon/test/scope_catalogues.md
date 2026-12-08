@@ -2,7 +2,7 @@
 
 
 
-<a href="egen-datamodell/egen-datamodell_feature_catalogue_overview.png" title="Klikk for stor visning"><img src="egen-datamodell/egen-datamodell_feature_catalogue_overview.png" alt="Datamodell Egen datamodell" style="max-width: 100%; height: auto;" /></a>
+<a href="egen-datamodell/egen-datamodell_diagram_Oversiktsdiagram.svg" title="Klikk for stor visning"><img src="egen-datamodell/egen-datamodell_diagram_Oversiktsdiagram.svg" alt="Datamodell Egen datamodell" style="max-width: 100%; height: auto;" /></a>
 
 
 
