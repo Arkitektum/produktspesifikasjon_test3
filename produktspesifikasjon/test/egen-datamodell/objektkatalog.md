@@ -6,7 +6,7 @@
 
 Diagram som viser at denne modellen er realisert fra SOSI Generelle typer og fagområdestandarden Plan 5.0
 
-<a href="egen-datamodell_diagram_Pakkerealisering_Regplanforslag.svg" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Pakkerealisering_Regplanforslag.svg" alt="Datamodell Egen datamodell - Pakkerealisering Regplanforslag" style="max-width: 100%; height: auto;" /></a>
+<a href="egen-datamodell_diagram_Pakkerealisering_Regplanforslag.png" title="Klikk for stor visning"><img src="egen-datamodell_diagram_Pakkerealisering_Regplanforslag.png" alt="Datamodell Egen datamodell - Pakkerealisering Regplanforslag" style="max-width: 100%; height: auto;" /></a>
 
 #### Oversiktsdiagram
 
