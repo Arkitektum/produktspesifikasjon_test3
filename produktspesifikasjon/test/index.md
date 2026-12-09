@@ -20,7 +20,7 @@ logo: ""
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** <br>
-> **Endret dato:** <br>
+> **Endret dato:** 07.12.2026<br>
 > **Språk:** <br>
 > **Kontaktinformasjon:** Arkitektum Web
 
@@ -61,7 +61,7 @@ logo: ""
 
 
 
-<a href="egen-datamodell/egen-datamodell_diagram_Oversiktsdiagram.svg" title="Klikk for stor visning"><img src="egen-datamodell/egen-datamodell_diagram_Oversiktsdiagram.svg" alt="Datamodell Egen datamodell" style="max-width: 100%; height: auto;" /></a>
+<a href="egen-datamodell/egen-datamodell_feature_catalogue_overview.png" title="Klikk for stor visning"><img src="egen-datamodell/egen-datamodell_feature_catalogue_overview.png" alt="Datamodell Egen datamodell" style="max-width: 100%; height: auto;" /></a>
 
 
 
