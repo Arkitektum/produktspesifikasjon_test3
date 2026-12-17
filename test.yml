@@ -2,7 +2,7 @@ dataset_title: Test
 dataset_organization: Arkitektum Web
 output_directory: produktspesifikasjon
 product_slug: test
-updated: '2026-12-07'
+updated: '2026-12-17'
 scopes:
 - name: Egen datamodell
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Kommunal-%20og%20moderniseringsdepartementet/Arealplan/Reguleringsplanforslag/Regplanforslag-2023_kodeendring2025.xml
