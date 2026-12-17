@@ -1,11 +1,11 @@
 ---
-title: "Test"
+title: "Test2"
 updated: "2026-12-17"
 organization: "Arkitektum Web"
 logo: ""
 ---
 
-# Produktspesifikasjon: Test
+# Produktspesifikasjon: Test2
 
 **
 
