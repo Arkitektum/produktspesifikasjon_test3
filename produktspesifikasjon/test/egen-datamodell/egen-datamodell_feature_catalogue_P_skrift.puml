@@ -4,7 +4,7 @@
 ' default PlantUML 4096px size limit from cropping the diagram.
 scale max 4000*4000
 
-title Test - Egen datamodell - Påskrift
+title Test2 - Egen datamodell - Påskrift
 
 skinparam backgroundColor #F5F5F5
 skinparam shadowing false

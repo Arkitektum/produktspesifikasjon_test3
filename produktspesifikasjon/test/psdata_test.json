@@ -1,13 +1,13 @@
 {
   "overview": "Denne produktspesifikasjonen er under arbeid. Datasettet er ennå ikke registrert i Geonorge sin kartkatalog, så beskrivelsen bygger på midlertidige opplysninger og datamodell fra SOSI modellregister, OGC API Features og/eller egen datamodell. Spesifikasjonen kobles til metadata i kartkatalogen når datasettet er registrert. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
-  "title": "Test",
+  "title": "Test2",
   "format": "text/html",
   "contact": {
     "organizationName": "Arkitektum Web",
     "role": "owner"
   },
   "identificationSection": {
-    "title": "Test",
+    "title": "Test2",
     "contact": [
       {
         "organizationName": "Arkitektum Web",
