@@ -1,6 +1,6 @@
 ---
 title: "Test"
-updated: "2026-12-07"
+updated: "2026-12-17"
 organization: "Arkitektum Web"
 logo: ""
 ---
@@ -19,12 +19,12 @@ logo: ""
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** <br>
-> **Endret dato:** 07.12.2026<br>
+> **Opprettet dato:** 07.12.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** <br>
 > **Kontaktinformasjon:** Arkitektum Web
 
-## Om produktet Test
+## Om produktet
 
 
 > **Romlig representasjonstype:** <br>
